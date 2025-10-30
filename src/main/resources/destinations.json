@@ -1,0 +1,1794 @@
+[
+  {
+    "name": "Paris",
+    "country": "France",
+    "activities": ["Sightseeing", "Shopping", "Café culture"],
+    "nationalDish": "Coq au Vin",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "The City of Light, known for its iconic landmarks like the Eiffel Tower and Louvre Museum.",
+    "tags": ["Romantic", "Historic", "Cultural"]
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "activities": ["Sightseeing", "Shopping", "Cultural experiences"],
+    "nationalDish": "Sushi",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture.",
+    "tags": ["Modern", "Cultural", "Vibrant"]
+  },
+  {
+    "name": "Bali",
+    "country": "Indonesia",
+    "activities": ["Beach lounging", "Surfing", "Yoga retreats"],
+    "nationalDish": "Nasi Goreng",
+    "bestTimeToVisit": "April to September",
+    "description": "An island paradise known for its stunning beaches, vibrant nightlife, and serene yoga retreats.",
+    "tags": ["Beach", "Relaxation", "Adventure"]
+  },
+  {
+    "name": "New York City",
+    "country": "USA",
+    "activities": ["Sightseeing", "Shopping", "Broadway shows"],
+    "nationalDish": "Burger",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "The city that never sleeps, famous for landmarks like Times Square and Central Park.",
+    "tags": ["Urban", "Cultural", "Diverse"]
+  },
+  {
+    "name": "Sydney",
+    "country": "Australia",
+    "activities": ["Beach lounging", "Opera House visit", "Harbour cruise"],
+    "nationalDish": "Meat Pie",
+    "bestTimeToVisit": "September to November, March to May",
+    "description": "A vibrant city known for its iconic Sydney Opera House and beautiful beaches.",
+    "tags": ["Beach", "Urban", "Cultural"]
+  },
+  {
+    "name": "Cape Town",
+    "country": "South Africa",
+    "activities": ["Table Mountain hike", "Wineries", "Beach lounging"],
+    "nationalDish": "Bobotie",
+    "bestTimeToVisit": "November to March",
+    "description": "A city known for its stunning landscapes, including Table Mountain and beautiful beaches.",
+    "tags": ["Nature", "Adventure", "Cultural"]
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "activities": ["Sightseeing", "Historic tours", "Café culture"],
+    "nationalDish": "Pizza",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "The Eternal City, famous for its rich history and landmarks like the Colosseum and Vatican City.",
+    "tags": ["Historic", "Cultural", "Romantic"]
+  },
+  {
+    "name": "Dubai",
+    "country": "UAE",
+    "activities": ["Shopping", "Luxury experiences", "Desert safari"],
+    "nationalDish": "Shawarma",
+    "bestTimeToVisit": "November to March",
+    "description": "A city known for its modern architecture, luxury shopping, and vibrant nightlife.",
+    "tags": ["Luxury", "Urban", "Adventure"]
+  },
+  {
+    "name": "Barcelona",
+    "country": "Spain",
+    "activities": ["Sightseeing", "Beach lounging", "Café culture"],
+    "nationalDish": "Paella",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "A city known for its stunning architecture, including works by Gaudí like the Sagrada Família.",
+    "tags": ["Cultural", "Historic", "Romantic"]
+  },
+  {
+    "name": "Istanbul",
+    "country": "Turkey",
+    "activities": ["Sightseeing", "Cultural experiences", "Shopping"],
+    "nationalDish": "Kebab",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "A city straddling Europe and Asia, known for its rich history and beautiful mosques.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Marrakech",
+    "country": "Morocco",
+    "activities": ["Sightseeing", "Shopping", "Cultural experiences"],
+    "nationalDish": "Tagine",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A vibrant city known for its historic medinas, bustling souks, and stunning palaces.",
+    "tags": ["Cultural", "Historic", "Exotic"]
+  },
+  {
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "activities": ["Sightseeing", "Beach lounging", "Carnival"],
+    "nationalDish": "Feijoada",
+    "bestTimeToVisit": "December to March",
+    "description": "Famous for its Copacabana and Ipanema beaches, and the iconic Christ the Redeemer statue.",
+    "tags": ["Vibrant", "Beach", "Festive"]
+  },
+  {
+    "name": "Vienna",
+    "country": "Austria",
+    "activities": ["Sightseeing", "Classical music", "Historic tours"],
+    "nationalDish": "Wiener Schnitzel",
+    "bestTimeToVisit": "April to May, September to October",
+    "description": "A city of classical music and opulent palaces, known for its rich cultural heritage.",
+    "tags": ["Cultural", "Historic", "Elegant"]
+  },
+  {
+    "name": "Santorini",
+    "country": "Greece",
+    "activities": ["Sightseeing", "Beach lounging", "Wine tasting"],
+    "nationalDish": "Moussaka",
+    "bestTimeToVisit": "April to November",
+    "description": "An island known for its stunning sunsets, white-washed buildings, and crystal-clear waters.",
+    "tags": ["Romantic", "Scenic", "Relaxation"]
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Koshari",
+    "bestTimeToVisit": "October to April",
+    "description": "Home to the ancient Pyramids of Giza and the rich history of the Pharaohs.",
+    "tags": ["Historic", "Cultural", "Ancient"]
+  },
+  {
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "activities": ["Sightseeing", "Nature tours", "Hot springs"],
+    "nationalDish": "Hákarl",
+    "bestTimeToVisit": "June to August, February to March",
+    "description": "A city known for its stunning natural landscapes, geothermal baths, and vibrant arts scene.",
+    "tags": ["Nature", "Adventure", "Relaxation"]
+  },
+  {
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "activities": ["Sightseeing", "Cultural experiences", "Street food tours"],
+    "nationalDish": "Pho",
+    "bestTimeToVisit": "October to April",
+    "description": "A city with a rich cultural heritage, bustling markets, and delicious street food.",
+    "tags": ["Cultural", "Historic", "Vibrant"]
+  },
+  {
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "activities": ["Sightseeing", "Canal tours", "Café culture"],
+    "nationalDish": "Stroopwafel",
+    "bestTimeToVisit": "April to May, September to November",
+    "description": "Known for its picturesque canals, historic museums, and vibrant nightlife.",
+    "tags": ["Cultural", "Romantic", "Urban"]
+  },
+  {
+    "name": "Kyoto",
+    "country": "Japan",
+    "activities": ["Sightseeing", "Cultural experiences", "Temple visits"],
+    "nationalDish": "Kaiseki",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "A city steeped in tradition, famous for its beautiful temples, gardens, and historic districts.",
+    "tags": ["Cultural", "Historic", "Scenic"]
+  },
+  {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "activities": ["Sightseeing", "Shopping", "Street food tours"],
+    "nationalDish": "Pad Thai",
+    "bestTimeToVisit": "November to February",
+    "description": "A bustling city known for its vibrant street life, ornate shrines, and delectable street food.",
+    "tags": ["Vibrant", "Cultural", "Urban"]
+  },
+  {
+    "name": "Venice",
+    "country": "Italy",
+    "activities": ["Sightseeing", "Canal tours", "Historic tours"],
+    "nationalDish": "Risotto",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "A city of canals and gondolas, known for its stunning architecture and romantic ambiance.",
+    "tags": ["Romantic", "Historic", "Scenic"]
+  },
+  {
+    "name": "San Francisco",
+    "country": "USA",
+    "activities": ["Sightseeing", "Wine tours", "Beach lounging"],
+    "nationalDish": "Sourdough Bread",
+    "bestTimeToVisit": "September to November",
+    "description": "Known for the Golden Gate Bridge, Alcatraz Island, and its vibrant arts scene.",
+    "tags": ["Urban", "Scenic", "Cultural"]
+  },
+  {
+    "name": "Prague",
+    "country": "Czech Republic",
+    "activities": ["Sightseeing", "Historic tours", "Café culture"],
+    "nationalDish": "Goulash",
+    "bestTimeToVisit": "May to September",
+    "description": "A city known for its stunning Gothic architecture and historic old town.",
+    "tags": ["Historic", "Cultural", "Romantic"]
+  },
+  {
+    "name": "Cancun",
+    "country": "Mexico",
+    "activities": ["Beach lounging", "Snorkeling", "Nightlife"],
+    "nationalDish": "Tacos",
+    "bestTimeToVisit": "December to April",
+    "description": "A popular beach destination known for its beautiful resorts and vibrant nightlife.",
+    "tags": ["Beach", "Relaxation", "Festive"]
+  },
+  {
+    "name": "Hong Kong",
+    "country": "China",
+    "activities": ["Sightseeing", "Shopping", "Cultural experiences"],
+    "nationalDish": "Dim Sum",
+    "bestTimeToVisit": "October to December",
+    "description": "A bustling metropolis known for its skyline, vibrant markets, and rich culture.",
+    "tags": ["Urban", "Cultural", "Modern"]
+  },
+  {
+    "name": "Edinburgh",
+    "country": "Scotland",
+    "activities": ["Sightseeing", "Historic tours", "Festival-going"],
+    "nationalDish": "Haggis",
+    "bestTimeToVisit": "May to September",
+    "description": "Known for its historic and cultural attractions, including the Edinburgh Castle and the annual Edinburgh Festival.",
+    "tags": ["Historic", "Cultural", "Festive"]
+  },
+  {
+    "name": "Phuket",
+    "country": "Thailand",
+    "activities": ["Beach lounging", "Water sports", "Nightlife"],
+    "nationalDish": "Tom Yum Goong",
+    "bestTimeToVisit": "November to April",
+    "description": "A tropical paradise known for its beautiful beaches, vibrant nightlife, and water sports.",
+    "tags": ["Beach", "Relaxation", "Festive"]
+  },
+  {
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "activities": ["Sightseeing", "Tango dancing", "Cultural experiences"],
+    "nationalDish": "Asado",
+    "bestTimeToVisit": "April to June, September to December",
+    "description": "Known for its European-style architecture, vibrant arts scene, and tango dancing.",
+    "tags": ["Cultural", "Urban", "Vibrant"]
+  },
+  {
+    "name": "Florence",
+    "country": "Italy",
+    "activities": ["Sightseeing", "Historic tours", "Art galleries"],
+    "nationalDish": "Bistecca alla Fiorentina",
+    "bestTimeToVisit": "May to September",
+    "description": "A city known for its art, culture, and history, including landmarks like the Uffizi Gallery and Florence Cathedral.",
+    "tags": ["Historic", "Cultural", "Romantic"]
+  },
+  {
+    "name": "Lisbon",
+    "country": "Portugal",
+    "activities": ["Sightseeing", "Historic tours", "Culinary tours"],
+    "nationalDish": "Bacalhau",
+    "bestTimeToVisit": "March to May, September to October",
+    "description": "A city known for its pastel-colored buildings, historic tram lines, and delicious cuisine.",
+    "tags": ["Cultural", "Historic", "Scenic"]
+  },
+  {
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "activities": ["Adventure sports", "Sightseeing", "Wine tasting"],
+    "nationalDish": "Pavlova",
+    "bestTimeToVisit": "December to February",
+    "description": "A picturesque town known for its adventure sports, stunning landscapes, and vibrant wine scene.",
+    "tags": ["Adventure", "Nature", "Relaxation"]
+  },
+  {
+    "name": "Toronto",
+    "country": "Canada",
+    "activities": ["Sightseeing", "Shopping", "Cultural experiences"],
+    "nationalDish": "Poutine",
+    "bestTimeToVisit": "April to May, September to November",
+    "description": "A bustling city known for its diverse culture, iconic CN Tower, and beautiful waterfront.",
+    "tags": ["Urban", "Cultural", "Diverse"]
+  },
+  {
+    "name": "Seoul",
+    "country": "South Korea",
+    "activities": ["Sightseeing", "Shopping", "Cultural experiences"],
+    "nationalDish": "Kimchi",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A vibrant city known for its modern skyscrapers, high-tech subways, and pop culture.",
+    "tags": ["Urban", "Cultural", "Vibrant"]
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "activities": ["Sightseeing", "Historic tours", "Nightlife"],
+    "nationalDish": "Currywurst",
+    "bestTimeToVisit": "May to September",
+    "description": "A city known for its art scene, modern landmarks, and rich history, including the Berlin Wall.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Auckland",
+    "country": "New Zealand",
+    "activities": ["Sightseeing", "Beach lounging", "Wine tours"],
+    "nationalDish": "Hangi",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A city known for its beautiful harbors, stunning beaches, and vibrant cultural scene.",
+    "tags": ["Beach", "Urban", "Relaxation"]
+  },
+  {
+    "name": "Athens",
+    "country": "Greece",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Souvlaki",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A city known for its ancient landmarks, including the Acropolis and Parthenon.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Lima",
+    "country": "Peru",
+    "activities": ["Sightseeing", "Culinary tours", "Historic tours"],
+    "nationalDish": "Lomo Saltado",
+    "bestTimeToVisit": "December to April",
+    "description": "A city known for its rich history, beautiful coastline, and world-class cuisine.",
+    "tags": ["Cultural", "Historic", "Scenic"]
+  },
+  {
+    "name": "Vancouver",
+    "country": "Canada",
+    "activities": ["Sightseeing", "Nature tours", "Cultural experiences"],
+    "nationalDish": "Smoked Salmon",
+    "bestTimeToVisit": "June to September",
+    "description": "A vibrant city known for its stunning natural beauty, diverse culture, and outdoor activities.",
+    "tags": ["Nature", "Urban", "Diverse"]
+  },
+  {
+    "name": "Singapore",
+    "country": "Singapore",
+    "activities": ["Sightseeing", "Shopping", "Culinary experiences"],
+    "nationalDish": "Hainanese Chicken Rice",
+    "bestTimeToVisit": "February to April",
+    "description": "A bustling city-state known for its modern skyline, diverse cuisine, and vibrant culture.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "Stockholm",
+    "country": "Sweden",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Meatballs",
+    "bestTimeToVisit": "May to September",
+    "description": "A city known for its beautiful archipelago, rich history, and vibrant cultural scene.",
+    "tags": ["Cultural", "Historic", "Scenic"]
+  },
+  {
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "activities": ["Sightseeing", "Shopping", "Culinary tours"],
+    "nationalDish": "Nasi Lemak",
+    "bestTimeToVisit": "May to July, December to February",
+    "description": "A vibrant city known for its modern skyline, diverse culture, and delicious food.",
+    "tags": ["Urban", "Cultural", "Modern"]
+  },
+  {
+    "name": "Havana",
+    "country": "Cuba",
+    "activities": ["Sightseeing", "Cultural tours", "Beach lounging"],
+    "nationalDish": "Ropa Vieja",
+    "bestTimeToVisit": "November to April",
+    "description": "A city known for its vibrant culture, historic architecture, and beautiful beaches.",
+    "tags": ["Cultural", "Historic", "Scenic"]
+  },
+  {
+    "name": "Munich",
+    "country": "Germany",
+    "activities": ["Sightseeing", "Historic tours", "Beer gardens"],
+    "nationalDish": "Weisswurst",
+    "bestTimeToVisit": "May to September",
+    "description": "A city known for its beautiful architecture, rich history, and famous beer gardens.",
+    "tags": ["Cultural", "Historic", "Festive"]
+  },
+  {
+    "name": "Dubrovnik",
+    "country": "Croatia",
+    "activities": ["Sightseeing", "Beach lounging", "Historic tours"],
+    "nationalDish": "Pasticada",
+    "bestTimeToVisit": "May to September",
+    "description": "A city known for its stunning medieval architecture, beautiful coastline, and vibrant culture.",
+    "tags": ["Historic", "Scenic", "Relaxation"]
+  },
+  {
+    "name": "Melbourne",
+    "country": "Australia",
+    "activities": ["Sightseeing", "Cultural experiences", "Coffee culture"],
+    "nationalDish": "Lamington",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A city known for its vibrant arts scene, diverse culture, and excellent coffee.",
+    "tags": ["Cultural", "Urban", "Vibrant"]
+  },
+  {
+    "name": "Delhi",
+    "country": "India",
+    "activities": ["Sightseeing", "Historic tours", "Culinary tours"],
+    "nationalDish": "Butter Chicken",
+    "bestTimeToVisit": "October to March",
+    "description": "A bustling city known for its rich history, vibrant markets, and delicious food.",
+    "tags": ["Historic", "Cultural", "Vibrant"]
+  },
+  {
+    "name": "Helsinki",
+    "country": "Finland",
+    "activities": ["Sightseeing", "Nature tours", "Cultural experiences"],
+    "nationalDish": "Karjalanpaisti",
+    "bestTimeToVisit": "June to August",
+    "description": "A city known for its stunning natural beauty, rich history, and vibrant cultural scene.",
+    "tags": ["Nature", "Urban", "Cultural"]
+  },
+  {
+    "name": "Madrid",
+    "country": "Spain",
+    "activities": ["Sightseeing", "Tapas tours", "Art museum visits"],
+    "nationalDish": "Tortilla Española",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Spain's capital, known for its rich cultural heritage, world-class art museums, and vibrant nightlife.",
+    "tags": ["Cultural", "Urban", "Historic"]
+  },
+  {
+    "name": "Jaipur",
+    "country": "India",
+    "activities": ["Historic tours", "Shopping", "Cultural experiences"],
+    "nationalDish": "Dal Baati Churma",
+    "bestTimeToVisit": "October to March",
+    "description": "The Pink City, famous for its stunning forts, palaces, and vibrant bazaars.",
+    "tags": ["Historic", "Cultural", "Exotic"]
+  },
+  {
+    "name": "Zanzibar",
+    "country": "Tanzania",
+    "activities": ["Beach lounging", "Spice tours", "Snorkeling"],
+    "nationalDish": "Pilau Rice",
+    "bestTimeToVisit": "June to October",
+    "description": "An archipelago in the Indian Ocean, known for its white-sand beaches, turquoise waters, and spice plantations.",
+    "tags": ["Beach", "Exotic", "Relaxation"]
+  },
+  {
+    "name": "Bora Bora",
+    "country": "French Polynesia",
+    "activities": ["Beach lounging", "Overwater bungalow stays", "Snorkeling"],
+    "nationalDish": "Poisson Cru",
+    "bestTimeToVisit": "November to April",
+    "description": "A tropical paradise known for its crystal-clear lagoon, coral reefs, and luxury resorts.",
+    "tags": ["Beach", "Romantic", "Relaxation"]
+  },
+  {
+    "name": "Petra",
+    "country": "Jordan",
+    "activities": ["Historic tours", "Hiking", "Cultural experiences"],
+    "nationalDish": "Mansaf",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "An ancient city carved into rose-colored cliffs, renowned for its archaeological wonder, the Treasury.",
+    "tags": ["Historic", "Cultural", "Adventure"]
+  },
+  {
+    "name": "Los Angeles",
+    "country": "USA",
+    "activities": ["Sightseeing", "Theme parks", "Beach lounging"],
+    "nationalDish": "Hot Dog",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Home to Hollywood, beautiful beaches, and diverse neighborhoods, offering a mix of entertainment and culture.",
+    "tags": ["Urban", "Entertainment", "Scenic"]
+  },
+  {
+    "name": "Chefchaouen",
+    "country": "Morocco",
+    "activities": ["Sightseeing", "Shopping", "Cultural experiences"],
+    "nationalDish": "Couscous",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Known as the Blue Pearl of Morocco, celebrated for its striking blue-washed buildings and vibrant mountain scenery.",
+    "tags": ["Cultural", "Scenic", "Historic"]
+  },
+  {
+    "name": "Bern",
+    "country": "Switzerland",
+    "activities": ["Sightseeing", "Historic tours", "Nature walks"],
+    "nationalDish": "Rösti",
+    "bestTimeToVisit": "May to September",
+    "description": "Switzerland's capital, famous for its medieval old town, scenic river views, and charming architecture.",
+    "tags": ["Historic", "Scenic", "Relaxation"]
+  },
+  {
+    "name": "Galway",
+    "country": "Ireland",
+    "activities": ["Sightseeing", "Pub hopping", "Cultural festivals"],
+    "nationalDish": "Irish Stew",
+    "bestTimeToVisit": "May to September",
+    "description": "A harbor city on Ireland’s west coast, celebrated for its lively arts scene, traditional Irish music, and coastal charm.",
+    "tags": ["Cultural", "Festive", "Coastal"]
+  },
+  {
+    "name": "Cusco",
+    "country": "Peru",
+    "activities": ["Historic tours", "Cultural experiences", "Hiking"],
+    "nationalDish": "Cuy (Guinea Pig)",
+    "bestTimeToVisit": "May to October",
+    "description": "Once the capital of the Inca Empire, known for its archaeological remains, Spanish colonial architecture, and gateway to Machu Picchu.",
+    "tags": ["Historic", "Cultural", "Adventure"]
+  },
+  {
+    "name": "Lyon",
+    "country": "France",
+    "activities": ["Gastronomic tours", "Sightseeing", "Museum visits"],
+    "nationalDish": "Quenelles",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "Known as the gastronomic capital of France, featuring historic architecture and a vibrant culinary scene.",
+    "tags": ["Cultural", "Historic", "Gastronomic"]
+  },
+  {
+    "name": "Salzburg",
+    "country": "Austria",
+    "activities": ["Sightseeing", "Sound of Music tours", "Castle visits"],
+    "nationalDish": "Salzburger Nockerl",
+    "bestTimeToVisit": "April to September",
+    "description": "Birthplace of Mozart, famous for its baroque architecture and stunning Alpine surroundings.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Cartagena",
+    "country": "Colombia",
+    "activities": ["Sightseeing", "Beach lounging", "Historic tours"],
+    "nationalDish": "Arepas de Huevo",
+    "bestTimeToVisit": "December to April",
+    "description": "A coastal city known for its well-preserved colonial architecture and vibrant Caribbean culture.",
+    "tags": ["Historic", "Coastal", "Vibrant"]
+  },
+  {
+    "name": "Chiang Mai",
+    "country": "Thailand",
+    "activities": ["Temple visits", "Night market tours", "Cooking classes"],
+    "nationalDish": "Khao Soi",
+    "bestTimeToVisit": "November to February",
+    "description": "A cultural hub in Northern Thailand, renowned for its ancient temples, vibrant markets, and mountainous landscapes.",
+    "tags": ["Cultural", "Scenic", "Exotic"]
+  },
+  {
+    "name": "Glasgow",
+    "country": "Scotland",
+    "activities": ["Museum visits", "Music festivals", "Historic tours"],
+    "nationalDish": "Scotch Pie",
+    "bestTimeToVisit": "May to September",
+    "description": "A city known for its Victorian and art nouveau architecture, dynamic music scene, and friendly locals.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Oslo",
+    "country": "Norway",
+    "activities": ["Sightseeing", "Museum visits", "Fjord tours"],
+    "nationalDish": "Fårikål",
+    "bestTimeToVisit": "May to September",
+    "description": "Norway's capital, celebrated for its green spaces, modern architecture, and proximity to stunning fjords.",
+    "tags": ["Urban", "Scenic", "Cultural"]
+  },
+  {
+    "name": "Bruges",
+    "country": "Belgium",
+    "activities": ["Canal tours", "Chocolate tasting", "Historic tours"],
+    "nationalDish": "Moules-Frites",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "A medieval city known for its picturesque canals, cobblestone streets, and historic churches.",
+    "tags": ["Historic", "Romantic", "Scenic"]
+  },
+  {
+    "name": "Budapest",
+    "country": "Hungary",
+    "activities": ["Thermal baths", "Historic tours", "Danube River cruises"],
+    "nationalDish": "Goulash",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "A city divided by the Danube, boasting stunning architecture, thermal spas, and a rich cultural heritage.",
+    "tags": ["Historic", "Cultural", "Romantic"]
+  },
+  {
+    "name": "Tallinn",
+    "country": "Estonia",
+    "activities": ["Sightseeing", "Medieval city tours", "Cultural experiences"],
+    "nationalDish": "Verivorst",
+    "bestTimeToVisit": "May to September",
+    "description": "The capital of Estonia, famed for its well-preserved medieval Old Town and vibrant tech scene.",
+    "tags": ["Historic", "Scenic", "Cultural"]
+  },
+  {
+    "name": "Bratislava",
+    "country": "Slovakia",
+    "activities": ["Sightseeing", "Historic tours", "Danube River cruises"],
+    "nationalDish": "Bryndzové Halušky",
+    "bestTimeToVisit": "April to October",
+    "description": "Slovakia's capital, known for its charming Old Town, hilltop castle, and laid-back atmosphere.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Beirut",
+    "country": "Lebanon",
+    "activities": ["Sightseeing", "Culinary tours", "Historic exploration"],
+    "nationalDish": "Kibbeh",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "Lebanon's capital, blending modern sophistication with a rich historic heritage along the Mediterranean Sea.",
+    "tags": ["Cultural", "Historic", "Vibrant"]
+  },
+  {
+    "name": "Santiago",
+    "country": "Chile",
+    "activities": ["Sightseeing", "Wine tours", "Cultural experiences"],
+    "nationalDish": "Empanadas",
+    "bestTimeToVisit": "September to November, March to May",
+    "description": "Chile's capital, framed by the Andes Mountains, offering a dynamic mix of modernity and tradition.",
+    "tags": ["Urban", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Manila",
+    "country": "Philippines",
+    "activities": ["Sightseeing", "Historic tours", "Food markets"],
+    "nationalDish": "Adobo",
+    "bestTimeToVisit": "December to May",
+    "description": "The bustling capital known for its Spanish colonial history, diverse cuisine, and lively atmosphere.",
+    "tags": ["Urban", "Historic", "Vibrant"]
+  },
+  {
+    "name": "Panama City",
+    "country": "Panama",
+    "activities": ["Sightseeing", "Canal visits", "Historic Casco Viejo tours"],
+    "nationalDish": "Sancocho",
+    "bestTimeToVisit": "December to April",
+    "description": "A modern metropolis famous for the Panama Canal, a sleek skyline, and the charm of its Old Quarter.",
+    "tags": ["Urban", "Historic", "Modern"]
+  },
+  {
+    "name": "Colombo",
+    "country": "Sri Lanka",
+    "activities": ["Sightseeing", "Temple visits", "Street food tours"],
+    "nationalDish": "Rice and Curry",
+    "bestTimeToVisit": "January to March",
+    "description": "Sri Lanka's commercial capital, a vibrant port city blending colonial architecture with modern high-rises.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Luxembourg City",
+    "country": "Luxembourg",
+    "activities": ["Sightseeing", "Castle visits", "Museum tours"],
+    "nationalDish": "Judd mat Gaardebounen",
+    "bestTimeToVisit": "May to September",
+    "description": "The capital of the Grand Duchy, known for its fortified medieval Old Town perched on dramatic cliffs.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Zermatt",
+    "country": "Switzerland",
+    "activities": ["Skiing", "Hiking", "Mountain rail tours"],
+    "nationalDish": "Raclette",
+    "bestTimeToVisit": "June to September for hiking, December to March for skiing",
+    "description": "A Swiss mountain resort town, famous for its skiing, mountaineering, and views of the iconic Matterhorn.",
+    "tags": ["Adventure", "Scenic", "Relaxation"]
+  },
+  {
+    "name": "Moscow",
+    "country": "Russia",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Borscht",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "Russia's capital, home to iconic sites like the Red Square and Kremlin, alongside a vibrant modern culture.",
+    "tags": ["Historic", "Urban", "Cultural"]
+  },
+  {
+    "name": "Warsaw",
+    "country": "Poland",
+    "activities": ["Sightseeing", "Historic tours", "Cultural events"],
+    "nationalDish": "Pierogi",
+    "bestTimeToVisit": "May to September",
+    "description": "Poland's capital, known for its rebuilt Old Town, rich history, and contemporary arts scene.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Ulaanbaatar",
+    "country": "Mongolia",
+    "activities": ["Sightseeing", "Cultural experiences", "Museum visits"],
+    "nationalDish": "Buuz",
+    "bestTimeToVisit": "June to August",
+    "description": "The capital of Mongolia, blending modern development with nomadic traditions, surrounded by vast steppe landscapes.",
+    "tags": ["Cultural", "Historic", "Exotic"]
+  },
+  {
+    "name": "Tbilisi",
+    "country": "Georgia",
+    "activities": ["Sightseeing", "Historic tours", "Wine tasting"],
+    "nationalDish": "Khinkali",
+    "bestTimeToVisit": "May to June, September to October",
+    "description": "Georgia’s capital, an eclectic mix of old-world charm and modern vibes, famous for its warm hospitality and wine culture.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Nairobi",
+    "country": "Kenya",
+    "activities": ["Safari tours", "Cultural experiences", "Urban sightseeing"],
+    "nationalDish": "Nyama Choma",
+    "bestTimeToVisit": "June to October, January to February",
+    "description": "Kenya’s bustling capital, a gateway to iconic wildlife reserves, known for its vibrant markets and diverse cultures.",
+    "tags": ["Adventure", "Urban", "Cultural"]
+  },
+  {
+    "name": "Casablanca",
+    "country": "Morocco",
+    "activities": ["Sightseeing", "Historic tours", "Beach lounging"],
+    "nationalDish": "Pastilla",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Morocco’s largest city, showcasing the impressive Hassan II Mosque, a modern urban vibe, and Atlantic coast views.",
+    "tags": ["Urban", "Historic", "Coastal"]
+  },
+  {
+    "name": "Fez",
+    "country": "Morocco",
+    "activities": ["Medina exploration", "Culinary tours", "Historic tours"],
+    "nationalDish": "Harira",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A cultural jewel with one of the world’s best-preserved medieval medinas, famed for its labyrinthine alleys and artisans.",
+    "tags": ["Historic", "Cultural", "Exotic"]
+  },
+  {
+    "name": "Sapporo",
+    "country": "Japan",
+    "activities": ["Sightseeing", "Snow festival", "Beer tasting"],
+    "nationalDish": "Sapporo Ramen",
+    "bestTimeToVisit": "June to August, December to February",
+    "description": "Hokkaido’s largest city, renowned for its annual Snow Festival, craft beer, and fresh seafood specialties.",
+    "tags": ["Urban", "Cultural", "Seasonal"]
+  },
+  {
+    "name": "Milan",
+    "country": "Italy",
+    "activities": ["Shopping", "Sightseeing", "Culinary experiences"],
+    "nationalDish": "Risotto alla Milanese",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "Italy’s fashion and design capital, home to the majestic Duomo and Leonardo da Vinci’s 'The Last Supper.'",
+    "tags": ["Urban", "Cultural", "Fashion"]
+  },
+  {
+    "name": "Porto",
+    "country": "Portugal",
+    "activities": ["Sightseeing", "Wine tasting", "Historic tours"],
+    "nationalDish": "Francesinha",
+    "bestTimeToVisit": "March to June, September to October",
+    "description": "A coastal gem in northwest Portugal, famous for its port wine production, Douro River vistas, and colorful facades.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Muscat",
+    "country": "Oman",
+    "activities": ["Sightseeing", "Beach lounging", "Historic tours"],
+    "nationalDish": "Shuwa",
+    "bestTimeToVisit": "November to March",
+    "description": "Oman’s port capital, boasting grand mosques, a scenic corniche, and a warm tradition of Arabian hospitality.",
+    "tags": ["Coastal", "Historic", "Cultural"]
+  },
+  {
+    "name": "Brussels",
+    "country": "Belgium",
+    "activities": ["Sightseeing", "Chocolate tasting", "Historic tours"],
+    "nationalDish": "Belgian Waffles",
+    "bestTimeToVisit": "April to September",
+    "description": "Belgium's capital, known for its Grand Place, European institutions, and delicious chocolates and waffles.",
+    "tags": ["Historic", "Cultural", "Culinary"]
+  },
+  {
+    "name": "Monaco",
+    "country": "Monaco",
+    "activities": ["Casino visits", "Sightseeing", "Luxury experiences"],
+    "nationalDish": "Barbagiuan",
+    "bestTimeToVisit": "April to October",
+    "description": "A glamorous principality on the French Riviera, famed for Monte Carlo’s lavish casino, upscale harbor, and Formula 1 Grand Prix.",
+    "tags": ["Luxury", "Scenic", "Urban"]
+  },
+  {
+    "name": "Marseille",
+    "country": "France",
+    "activities": ["Sightseeing", "Seaside dining", "Historic tours"],
+    "nationalDish": "Bouillabaisse",
+    "bestTimeToVisit": "April to October",
+    "description": "A historic port city on France’s southern coast, known for its maritime heritage, Old Port, and diverse culture.",
+    "tags": ["Coastal", "Historic", "Cultural"]
+  },
+  {
+    "name": "Basel",
+    "country": "Switzerland",
+    "activities": ["Art museum visits", "Sightseeing", "Cultural festivals"],
+    "nationalDish": "Fondue",
+    "bestTimeToVisit": "May to September",
+    "description": "A cultural hub on the Rhine, celebrated for its world-class art scene, medieval Old Town, and annual carnivals.",
+    "tags": ["Cultural", "Historic", "Scenic"]
+  },
+  {
+    "name": "Hiroshima",
+    "country": "Japan",
+    "activities": ["Sightseeing", "Peace Memorial Park visit", "Local cuisine tasting"],
+    "nationalDish": "Okonomiyaki",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "A city reborn from history, renowned for its Peace Memorial Park, resilient spirit, and savory okonomiyaki.",
+    "tags": ["Historic", "Cultural", "Modern"]
+  },
+  {
+    "name": "Osaka",
+    "country": "Japan",
+    "activities": ["Sightseeing", "Street food tours", "Theme park visits"],
+    "nationalDish": "Takoyaki",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "A vibrant Japanese city famous for its casual food scene, historic castle, and lively nightlife.",
+    "tags": ["Urban", "Culinary", "Vibrant"]
+  },
+  {
+    "name": "Siem Reap",
+    "country": "Cambodia",
+    "activities": ["Temple visits", "Cultural experiences", "Night markets"],
+    "nationalDish": "Amok Trey (Fish Amok)",
+    "bestTimeToVisit": "November to March",
+    "description": "Gateway to the Angkor Wat temple complex, offering insight into Cambodia’s ancient Khmer Empire.",
+    "tags": ["Historic", "Cultural", "Exotic"]
+  },
+  {
+    "name": "Shanghai",
+    "country": "China",
+    "activities": ["Sightseeing", "Shopping", "Culinary tours"],
+    "nationalDish": "Xiaolongbao",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A global financial hub boasting a futuristic skyline, the historic Bund, and bustling food streets.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "Xi'an",
+    "country": "China",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Biang Biang Noodles",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Ancient capital of China, famed for the Terracotta Army, city walls, and Silk Road heritage.",
+    "tags": ["Historic", "Cultural", "Ancient"]
+  },
+  {
+    "name": "Doha",
+    "country": "Qatar",
+    "activities": ["Sightseeing", "Desert safari", "Luxury shopping"],
+    "nationalDish": "Machboos",
+    "bestTimeToVisit": "November to March",
+    "description": "A modern metropolis on the Persian Gulf, known for its futuristic skyline, museums, and Arabic hospitality.",
+    "tags": ["Luxury", "Urban", "Cultural"]
+  },
+  {
+    "name": "Phnom Penh",
+    "country": "Cambodia",
+    "activities": ["Royal Palace visit", "Historic tours", "Street food tasting"],
+    "nationalDish": "Fish Amok",
+    "bestTimeToVisit": "November to March",
+    "description": "Cambodia’s bustling capital, home to the ornate Royal Palace and remnants of the country’s rich Khmer history.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Honolulu",
+    "country": "USA",
+    "activities": ["Beach lounging", "Surfing", "Historic tours"],
+    "nationalDish": "Poke",
+    "bestTimeToVisit": "April to October",
+    "description": "Hawaii’s capital on the island of Oahu, known for its iconic Waikiki Beach, volcano hikes, and Polynesian heritage.",
+    "tags": ["Beach", "Urban", "Tropical"]
+  },
+  {
+    "name": "Quebec City",
+    "country": "Canada",
+    "activities": ["Sightseeing", "Historic tours", "Winter carnival"],
+    "nationalDish": "Tourtière",
+    "bestTimeToVisit": "June to September, December for winter festivities",
+    "description": "A UNESCO World Heritage site with a charming Old Town, fortified walls, and vibrant French-Canadian culture.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Puerto Vallarta",
+    "country": "Mexico",
+    "activities": ["Beach lounging", "Water sports", "Nightlife"],
+    "nationalDish": "Birria",
+    "bestTimeToVisit": "April to June",
+    "description": "A resort town on Mexico’s Pacific coast known for its picturesque beaches, vibrant art scene, and lively nightlife.",
+    "tags": ["Beach", "Festive", "Relaxation"]
+  },
+  {
+    "name": "Abu Dhabi",
+    "country": "UAE",
+    "activities": ["Sightseeing", "Luxury shopping", "Desert safari"],
+    "nationalDish": "Harees",
+    "bestTimeToVisit": "November to March",
+    "description": "The capital of the UAE, showcasing modern architecture, the monumental Sheikh Zayed Grand Mosque, and cultural heritage.",
+    "tags": ["Luxury", "Urban", "Modern"]
+  },
+  {
+    "name": "Bucharest",
+    "country": "Romania",
+    "activities": ["Sightseeing", "Historic tours", "Cultural festivals"],
+    "nationalDish": "Sarmale",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "Romania’s capital, blending monumental communist-era architecture with vibrant nightlife and a dynamic arts scene.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Yerevan",
+    "country": "Armenia",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Khorovats",
+    "bestTimeToVisit": "May to June, September to October",
+    "description": "Armenia’s pink-stone capital, one of the world’s oldest continuously inhabited cities, featuring rich history and café culture.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Sarajevo",
+    "country": "Bosnia and Herzegovina",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Ćevapi",
+    "bestTimeToVisit": "May to September",
+    "description": "A multicultural city shaped by Ottoman, Austro-Hungarian, and Yugoslav influences, nestled in a scenic valley.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Valletta",
+    "country": "Malta",
+    "activities": ["Historic tours", "Sightseeing", "Harbor cruises"],
+    "nationalDish": "Stuffat tal-Fenek",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "Malta’s diminutive capital, rich with 16th-century architecture, grand churches, and vibrant harbor views.",
+    "tags": ["Historic", "Cultural", "Coastal"]
+  },
+  {
+    "name": "Naples",
+    "country": "Italy",
+    "activities": ["Sightseeing", "Culinary tours", "Historic exploration"],
+    "nationalDish": "Pizza Margherita",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "A bustling Italian city near Mount Vesuvius, famed for its historic center, archeological sites, and world-renowned pizza.",
+    "tags": ["Historic", "Culinary", "Urban"]
+  },
+  {
+    "name": "London",
+    "country": "England",
+    "activities": ["Sightseeing", "Museum visits", "Theatre shows"],
+    "nationalDish": "Fish and Chips",
+    "bestTimeToVisit": "April to September",
+    "description": "The capital of England, renowned for iconic landmarks such as Big Ben, the Tower of London, and Buckingham Palace.",
+    "tags": ["Urban", "Historic", "Cultural"]
+  },
+  {
+    "name": "Dublin",
+    "country": "Ireland",
+    "activities": ["Pub hopping", "Historic tours", "Literary trails"],
+    "nationalDish": "Coddle",
+    "bestTimeToVisit": "May to September",
+    "description": "Ireland’s capital on the River Liffey, famed for its literary heritage, friendly pubs, and Georgian architecture.",
+    "tags": ["Historic", "Cultural", "Festive"]
+  },
+  {
+    "name": "Agra",
+    "country": "India",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Petha",
+    "bestTimeToVisit": "October to March",
+    "description": "Home to the Taj Mahal, a UNESCO World Heritage Site, reflecting India’s rich Mughal history and architecture.",
+    "tags": ["Historic", "Cultural", "Romantic"]
+  },
+  {
+    "name": "Varanasi",
+    "country": "India",
+    "activities": ["Ganges boat rides", "Temple visits", "Cultural immersions"],
+    "nationalDish": "Kachori Sabzi",
+    "bestTimeToVisit": "October to March",
+    "description": "One of the world’s oldest continually inhabited cities, revered for its sacred ghats and spiritual atmosphere.",
+    "tags": ["Spiritual", "Historic", "Cultural"]
+  },
+  {
+    "name": "Mumbai",
+    "country": "India",
+    "activities": ["Sightseeing", "Street food tours", "Bollywood experiences"],
+    "nationalDish": "Vada Pav",
+    "bestTimeToVisit": "October to February",
+    "description": "India’s bustling financial hub, known for its diverse culture, iconic film industry, and vibrant street life.",
+    "tags": ["Urban", "Cultural", "Vibrant"]
+  },
+  {
+    "name": "Beijing",
+    "country": "China",
+    "activities": ["Sightseeing", "Historic tours", "Culinary experiences"],
+    "nationalDish": "Peking Duck",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "China’s capital, home to the Forbidden City, the Great Wall, and centuries of imperial history.",
+    "tags": ["Historic", "Cultural", "Modern"]
+  },
+  {
+    "name": "Macao",
+    "country": "China",
+    "activities": ["Casino visits", "Sightseeing", "Culinary tours"],
+    "nationalDish": "Minchi",
+    "bestTimeToVisit": "October to December",
+    "description": "A former Portuguese colony known for its grand casinos, UNESCO-listed old town, and fusion Macanese cuisine.",
+    "tags": ["Urban", "Historic", "Luxury"]
+  },
+  {
+    "name": "Penang",
+    "country": "Malaysia",
+    "activities": ["Street food tours", "Historic tours", "Beach lounging"],
+    "nationalDish": "Char Kway Teow",
+    "bestTimeToVisit": "December to February, June to August",
+    "description": "Renowned for its UNESCO World Heritage site in George Town, showcasing eclectic architecture and world-class street food.",
+    "tags": ["Cultural", "Culinary", "Historic"]
+  },
+  {
+    "name": "Krabi",
+    "country": "Thailand",
+    "activities": ["Beach lounging", "Island hopping", "Rock climbing"],
+    "nationalDish": "Massaman Curry",
+    "bestTimeToVisit": "November to March",
+    "description": "A coastal province offering stunning limestone cliffs, crystal-clear waters, and access to famous Thai islands.",
+    "tags": ["Beach", "Adventure", "Scenic"]
+  },
+  {
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "activities": ["Sightseeing", "War museum visits", "Street food tours"],
+    "nationalDish": "Bánh mì",
+    "bestTimeToVisit": "December to April",
+    "description": "Vietnam’s largest city, a dynamic blend of French colonial architecture, bustling markets, and modern skyscrapers.",
+    "tags": ["Urban", "Historic", "Cultural"]
+  },
+  {
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "activities": ["Sightseeing", "Shopping", "Culinary tours"],
+    "nationalDish": "Soto Betawi",
+    "bestTimeToVisit": "June to September",
+    "description": "Indonesia’s sprawling capital, offering a mix of diverse cultures, historic sites, and vibrant street-food scenes.",
+    "tags": ["Urban", "Cultural", "Modern"]
+  },
+  {
+    "name": "Rabat",
+    "country": "Morocco",
+    "activities": ["Sightseeing", "Historic tours", "Museum visits"],
+    "nationalDish": "Bastilla",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Morocco’s capital, known for its well-preserved Islamic and French-colonial heritage, coastal setting, and royal sites.",
+    "tags": ["Historic", "Coastal", "Cultural"]
+  },
+  {
+    "name": "Tangier",
+    "country": "Morocco",
+    "activities": ["Sightseeing", "Beach lounging", "Cultural experiences"],
+    "nationalDish": "Msemen",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A port city on the Strait of Gibraltar, offering a blend of North African, Spanish, and French influences.",
+    "tags": ["Coastal", "Historic", "Cultural"]
+  },
+  {
+    "name": "Tehran",
+    "country": "Iran",
+    "activities": ["Sightseeing", "Museum visits", "Bazaar shopping"],
+    "nationalDish": "Chelo Kebab",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Iran’s bustling capital, known for its rich Persian history, vibrant bazaars, and snow-capped Alborz mountains.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Manama",
+    "country": "Bahrain",
+    "activities": ["Sightseeing", "Museum visits", "Luxury shopping"],
+    "nationalDish": "Muhammar",
+    "bestTimeToVisit": "November to March",
+    "description": "Bahrain’s modern capital on the Persian Gulf, featuring a thriving financial sector, souks, and cultural landmarks.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "Kuwait City",
+    "country": "Kuwait",
+    "activities": ["Sightseeing", "Luxury shopping", "Cultural experiences"],
+    "nationalDish": "Margoog",
+    "bestTimeToVisit": "November to March",
+    "description": "A modern city on the Arabian Gulf, renowned for its skyscrapers, maritime heritage, and traditional souks.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "Jeddah",
+    "country": "Saudi Arabia",
+    "activities": ["Historic tours", "Shopping", "Corniche walks"],
+    "nationalDish": "Kabsa",
+    "bestTimeToVisit": "November to March",
+    "description": "A major port city on the Red Sea, gateway to Mecca, blending historic architecture with a vibrant waterfront.",
+    "tags": ["Coastal", "Historic", "Cultural"]
+  },
+  {
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "activities": ["Sightseeing", "Museum visits", "Desert excursions"],
+    "nationalDish": "Saleeg",
+    "bestTimeToVisit": "November to March",
+    "description": "The capital of Saudi Arabia, known for its modern skyline, desert landscapes, and growing cultural scene.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "Hobart",
+    "country": "Australia",
+    "activities": ["Sightseeing", "Museum visits", "Nature walks"],
+    "nationalDish": "Tasmanian Scallop Pie",
+    "bestTimeToVisit": "December to February",
+    "description": "Tasmania’s waterfront capital, offering a blend of heritage architecture, creative arts, and scenic mountain views.",
+    "tags": ["Coastal", "Historic", "Scenic"]
+  },
+  {
+    "name": "Perth",
+    "country": "Australia",
+    "activities": ["Beach lounging", "Wine tours", "Sightseeing"],
+    "nationalDish": "Barramundi",
+    "bestTimeToVisit": "September to November, March to May",
+    "description": "A sunny city on Australia’s west coast, famed for its laid-back lifestyle, beautiful beaches, and nearby vineyards.",
+    "tags": ["Coastal", "Relaxation", "Urban"]
+  },
+  {
+    "name": "Brisbane",
+    "country": "Australia",
+    "activities": ["Sightseeing", "River cruises", "Cultural events"],
+    "nationalDish": "Moreton Bay Bugs",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Queensland’s lively capital along the Brisbane River, known for its outdoor lifestyle, arts scene, and mild climate.",
+    "tags": ["Urban", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Cairns",
+    "country": "Australia",
+    "activities": ["Great Barrier Reef tours", "Rainforest walks", "Beach lounging"],
+    "nationalDish": "Mud Crab",
+    "bestTimeToVisit": "June to October",
+    "description": "A gateway to the Great Barrier Reef and Daintree Rainforest, prized for its tropical climate and outdoor adventures.",
+    "tags": ["Nature", "Adventure", "Scenic"]
+  },
+  {
+    "name": "Darwin",
+    "country": "Australia",
+    "activities": ["Sightseeing", "National park excursions", "Cultural experiences"],
+    "nationalDish": "Kangaroo Steak",
+    "bestTimeToVisit": "May to October",
+    "description": "A multicultural city in Australia’s Northern Territory, offering rich Indigenous heritage and rugged outback landscapes.",
+    "tags": ["Nature", "Urban", "Cultural"]
+  },
+  {
+    "name": "Wellington",
+    "country": "New Zealand",
+    "activities": ["Sightseeing", "Museum visits", "Harbour tours"],
+    "nationalDish": "Green-Lipped Mussels",
+    "bestTimeToVisit": "December to February",
+    "description": "The capital city, perched near a scenic harbour, renowned for its creative arts, film industry, and café culture.",
+    "tags": ["Urban", "Scenic", "Cultural"]
+  },
+  {
+    "name": "Kathmandu",
+    "country": "Nepal",
+    "activities": ["Historic tours", "Temple visits", "Trekking gateways"],
+    "nationalDish": "Dal Bhat",
+    "bestTimeToVisit": "September to November, February to April",
+    "description": "Nepal’s capital in the Himalayas, known for its vibrant culture, ancient temples, and access to trekking routes.",
+    "tags": ["Historic", "Cultural", "Adventure"]
+  },
+  {
+    "name": "Kandy",
+    "country": "Sri Lanka",
+    "activities": ["Temple visits", "Cultural shows", "Tea plantation tours"],
+    "nationalDish": "Kottu Roti",
+    "bestTimeToVisit": "December to April",
+    "description": "A charming hill city, home to the Temple of the Tooth, lush landscapes, and rich Sinhalese traditions.",
+    "tags": ["Cultural", "Historic", "Scenic"]
+  },
+  {
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "activities": ["Sightseeing", "Museum visits", "Cultural experiences"],
+    "nationalDish": "Injera",
+    "bestTimeToVisit": "October to June",
+    "description": "Ethiopia’s sprawling capital and diplomatic hub, boasting rich history, diverse cultures, and vibrant markets.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Victoria",
+    "country": "Seychelles",
+    "activities": ["Beach lounging", "Island hopping", "Market visits"],
+    "nationalDish": "Fresh Grilled Fish",
+    "bestTimeToVisit": "May to September",
+    "description": "The small capital on Mahé Island, offering tropical beaches, Creole culture, and lush mountain backdrops.",
+    "tags": ["Beach", "Relaxation", "Tropical"]
+  },
+  {
+    "name": "Malé",
+    "country": "Maldives",
+    "activities": ["Sightseeing", "Island hopping", "Snorkeling"],
+    "nationalDish": "Garudhiya",
+    "bestTimeToVisit": "November to April",
+    "description": "Capital of the Maldives, densely populated and known for its colorful buildings and gateway to coral atolls.",
+    "tags": ["Urban", "Tropical", "Beach"]
+  },
+  {
+    "name": "Port Louis",
+    "country": "Mauritius",
+    "activities": ["Sightseeing", "Beach visits", "Culinary explorations"],
+    "nationalDish": "Dholl Puri",
+    "bestTimeToVisit": "May to December",
+    "description": "Mauritius’ bustling capital port, blending French colonial heritage, diverse cultures, and island charm.",
+    "tags": ["Coastal", "Cultural", "Tropical"]
+  },
+  {
+    "name": "Alexandria",
+    "country": "Egypt",
+    "activities": ["Sightseeing", "Historic tours", "Coastal walks"],
+    "nationalDish": "Ful Medames",
+    "bestTimeToVisit": "March to June, September to November",
+    "description": "An ancient Mediterranean port city once home to the famous Library of Alexandria, blending Greek and Egyptian history.",
+    "tags": ["Coastal", "Historic", "Cultural"]
+  },
+  {
+    "name": "Tunis",
+    "country": "Tunisia",
+    "activities": ["Medina exploration", "Cultural experiences", "Museum visits"],
+    "nationalDish": "Brik",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "Tunisia’s capital, merging a vibrant Arabic medina, French colonial architecture, and remnants of ancient Carthage.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "activities": ["Sightseeing", "Township tours", "Museum visits"],
+    "nationalDish": "Pap and Sheba",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "South Africa’s largest city, a vibrant economic hub evolving from its gold-mining roots to a modern metropolis.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Durban",
+    "country": "South Africa",
+    "activities": ["Beach lounging", "Surfing", "Cultural experiences"],
+    "nationalDish": "Biryani",
+    "bestTimeToVisit": "April to September",
+    "description": "A coastal city on the Indian Ocean, famous for its golden beaches, subtropical climate, and multicultural heritage.",
+    "tags": ["Coastal", "Urban", "Cultural"]
+  },
+  {
+    "name": "Amman",
+    "country": "Jordan",
+    "activities": ["Sightseeing", "Historic tours", "Culinary experiences"],
+    "nationalDish": "Maqluba",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Jordan’s modern capital, built on rolling hills, offering ancient ruins, Middle Eastern cuisine, and bustling souks.",
+    "tags": ["Historic", "Cultural", "Urban"]
+  },
+  {
+    "name": "Bogotá",
+    "country": "Colombia",
+    "activities": ["Sightseeing", "Museum visits", "Cultural events"],
+    "nationalDish": "Ajiaco",
+    "bestTimeToVisit": "December to March, July to August",
+    "description": "Colombia’s high-altitude capital, known for its historic La Candelaria district and thriving art and food scenes.",
+    "tags": ["Urban", "Historic", "Cultural"]
+  },
+  {
+    "name": "Quito",
+    "country": "Ecuador",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Locro de Papa",
+    "bestTimeToVisit": "June to September",
+    "description": "The world’s second-highest capital city, celebrated for its well-preserved colonial center and Andean landscapes.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "São Paulo",
+    "country": "Brazil",
+    "activities": ["Sightseeing", "Cultural events", "Nightlife"],
+    "nationalDish": "Churrasco",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "Brazil’s financial powerhouse, offering diverse neighborhoods, avant-garde art, and a vibrant gastronomic scene.",
+    "tags": ["Urban", "Cultural", "Vibrant"]
+  },
+  {
+    "name": "Montevideo",
+    "country": "Uruguay",
+    "activities": ["Sightseeing", "Beach strolls", "Cultural tours"],
+    "nationalDish": "Chivito",
+    "bestTimeToVisit": "November to March",
+    "description": "Uruguay’s laid-back capital along the Río de la Plata, blending neoclassical architecture with a lively arts scene.",
+    "tags": ["Coastal", "Urban", "Historic"]
+  },
+  {
+    "name": "La Paz",
+    "country": "Bolivia",
+    "activities": ["Sightseeing", "Cable car rides", "Cultural experiences"],
+    "nationalDish": "Salteñas",
+    "bestTimeToVisit": "May to October",
+    "description": "One of the world’s highest administrative capitals, set in a dramatic canyon and rich with Andean culture.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Mexico City",
+    "country": "Mexico",
+    "activities": ["Historic tours", "Culinary experiences", "Museum visits"],
+    "nationalDish": "Tacos al Pastor",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Mexico’s sprawling capital, famed for its ancient Aztec heritage, dynamic arts scene, and incredible street food.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Guadalajara",
+    "country": "Mexico",
+    "activities": ["Sightseeing", "Cultural festivals", "Culinary tours"],
+    "nationalDish": "Torta Ahogada",
+    "bestTimeToVisit": "October to December, February to April",
+    "description": "Jalisco’s capital, celebrated as the home of mariachi and tequila, with a vibrant colonial center.",
+    "tags": ["Cultural", "Historic", "Festive"]
+  },
+  {
+    "name": "Las Vegas",
+    "country": "USA",
+    "activities": ["Casino hopping", "Entertainment shows", "Fine dining"],
+    "nationalDish": "Shrimp Cocktail",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "An iconic resort city in the Nevada desert, renowned for its 24-hour casinos, dazzling shows, and lively nightlife.",
+    "tags": ["Urban", "Entertainment", "Luxury"]
+  },
+  {
+    "name": "Boston",
+    "country": "USA",
+    "activities": ["Historic tours", "Museum visits", "Culinary experiences"],
+    "nationalDish": "Clam Chowder",
+    "bestTimeToVisit": "June to October",
+    "description": "A historic city on the East Coast, known for the Freedom Trail, prestigious universities, and vibrant cultural scene.",
+    "tags": ["Historic", "Urban", "Cultural"]
+  },
+  {
+    "name": "Washington D.C.",
+    "country": "USA",
+    "activities": ["Monument visits", "Museum tours", "Cultural events"],
+    "nationalDish": "Half-Smoke",
+    "bestTimeToVisit": "March to June, September to November",
+    "description": "The U.S. capital, home to the White House, Capitol, and world-class museums lining the National Mall.",
+    "tags": ["Historic", "Political", "Urban"]
+  },
+  {
+    "name": "Montreal",
+    "country": "Canada",
+    "activities": ["Sightseeing", "Cultural festivals", "Culinary tours"],
+    "nationalDish": "Montreal Smoked Meat",
+    "bestTimeToVisit": "June to September",
+    "description": "A French-speaking metropolis known for its vibrant arts, historic Old Port, and diverse food scene.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Gdańsk",
+    "country": "Poland",
+    "activities": ["Sightseeing", "Historic tours", "Museum visits"],
+    "nationalDish": "Bigos",
+    "bestTimeToVisit": "May to September",
+    "description": "A port city on the Baltic coast, with a beautifully restored Old Town reflecting its Hanseatic history.",
+    "tags": ["Historic", "Cultural", "Coastal"]
+  },
+  {
+    "name": "Hamburg",
+    "country": "Germany",
+    "activities": ["Sightseeing", "Harbor tours", "Cultural events"],
+    "nationalDish": "Franzbrötchen",
+    "bestTimeToVisit": "May to September",
+    "description": "A major port city in northern Germany, celebrated for its maritime heritage, modern architecture, and vibrant nightlife.",
+    "tags": ["Urban", "Historic", "Cultural"]
+  },
+  {
+    "name": "Cologne",
+    "country": "Germany",
+    "activities": ["Sightseeing", "Cathedral visits", "Cultural festivals"],
+    "nationalDish": "Himmel un Ääd",
+    "bestTimeToVisit": "May to September",
+    "description": "A historic Rhine city best known for its Gothic cathedral, lively carnival celebrations, and rich art scene.",
+    "tags": ["Historic", "Cultural", "Festive"]
+  },
+  {
+    "name": "St. Petersburg",
+    "country": "Russia",
+    "activities": ["Sightseeing", "Museum visits", "Canal tours"],
+    "nationalDish": "Beef Stroganoff",
+    "bestTimeToVisit": "May to September",
+    "description": "Russia’s imperial capital, famed for its grand palaces, the Hermitage Museum, and a labyrinth of canals.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Sochi",
+    "country": "Russia",
+    "activities": ["Sightseeing", "Beach lounging", "Mountain sports"],
+    "nationalDish": "Shashlik",
+    "bestTimeToVisit": "May to September",
+    "description": "A Russian resort city on the Black Sea coast, known for its subtropical climate, mountain scenery, and winter sports facilities.",
+    "tags": ["Coastal", "Adventure", "Scenic"]
+  },
+  {
+    "name": "Bangalore",
+    "country": "India",
+    "activities": ["Sightseeing", "Tech hub visits", "Culinary tours"],
+    "nationalDish": "Bisi Bele Bath",
+    "bestTimeToVisit": "October to February",
+    "description": "The Silicon Valley of India, known for its lush parks, vibrant nightlife, and booming tech industry.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "Mysore",
+    "country": "India",
+    "activities": ["Historic tours", "Palace visits", "Cultural experiences"],
+    "nationalDish": "Mysore Masala Dosa",
+    "bestTimeToVisit": "October to March",
+    "description": "A city of palaces in southern India, celebrated for its royal heritage, grand architecture, and rich traditions.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Pune",
+    "country": "India",
+    "activities": ["Historic tours", "Spiritual centers", "Cultural experiences"],
+    "nationalDish": "Misal Pav",
+    "bestTimeToVisit": "October to February",
+    "description": "A cultural and educational hub in western India, blending Maratha heritage, vibrant nightlife, and diverse cuisine.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Seville",
+    "country": "Spain",
+    "activities": ["Sightseeing", "Flamenco shows", "Tapas tours"],
+    "nationalDish": "Gazpacho",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Andalusia’s capital, famous for its Moorish architecture, grand cathedral, and passionate flamenco culture.",
+    "tags": ["Historic", "Cultural", "Festive"]
+  },
+  {
+    "name": "Granada",
+    "country": "Spain",
+    "activities": ["Sightseeing", "Historic tours", "Tapas hopping"],
+    "nationalDish": "Tortilla del Sacromonte",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "Home to the Alhambra Palace, set against the Sierra Nevada mountains, offering a fusion of Moorish and Spanish heritage.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Valencia",
+    "country": "Spain",
+    "activities": ["Sightseeing", "Beach lounging", "Culinary experiences"],
+    "nationalDish": "Paella Valenciana",
+    "bestTimeToVisit": "March to June, September to November",
+    "description": "A city blending futuristic architecture and old-world charm, famous for its paella, festivals, and sunny beaches.",
+    "tags": ["Cultural", "Beach", "Modern"]
+  },
+  {
+    "name": "Baku",
+    "country": "Azerbaijan",
+    "activities": ["Sightseeing", "Historic tours", "Cultural festivals"],
+    "nationalDish": "Plov",
+    "bestTimeToVisit": "April to June, September to October",
+    "description": "A city where ancient walled quarters meet futuristic skyscrapers, offering a mix of Persian, Russian, and Ottoman influences.",
+    "tags": ["Historic", "Modern", "Cultural"]
+  },
+  {
+    "name": "Almaty",
+    "country": "Kazakhstan",
+    "activities": ["Sightseeing", "Mountain excursions", "Culinary experiences"],
+    "nationalDish": "Beshbarmak",
+    "bestTimeToVisit": "June to September",
+    "description": "Former capital of Kazakhstan, nestled at the foot of the Trans-Ili Alatau mountains, blending urban life with natural beauty.",
+    "tags": ["Urban", "Scenic", "Cultural"]
+  },
+  {
+    "name": "Samarkand",
+    "country": "Uzbekistan",
+    "activities": ["Sightseeing", "Historic tours", "Cultural experiences"],
+    "nationalDish": "Plov",
+    "bestTimeToVisit": "April to May, September to November",
+    "description": "A Silk Road gem, boasting stunning Islamic architecture like Registan Square and centuries of trading heritage.",
+    "tags": ["Historic", "Cultural", "Exotic"]
+  },
+  {
+    "name": "Tashkent",
+    "country": "Uzbekistan",
+    "activities": ["Sightseeing", "Museum visits", "Culinary tours"],
+    "nationalDish": "Shashlik",
+    "bestTimeToVisit": "April to May, September to November",
+    "description": "Uzbekistan’s capital, a vibrant city combining Soviet-era buildings, modern development, and Central Asian culture.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Hue",
+    "country": "Vietnam",
+    "activities": ["Historic tours", "River cruises", "Culinary experiences"],
+    "nationalDish": "Bún Bò Huế",
+    "bestTimeToVisit": "January to April",
+    "description": "The former imperial capital, home to the Perfume River, royal citadels, and unique central Vietnamese cuisine.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Hoi An",
+    "country": "Vietnam",
+    "activities": ["Sightseeing", "Lantern festivals", "Tailoring"],
+    "nationalDish": "Cao Lầu",
+    "bestTimeToVisit": "February to April",
+    "description": "A UNESCO-listed town boasting well-preserved trading port architecture, colorful lanterns, and delicious street food.",
+    "tags": ["Historic", "Cultural", "Romantic"]
+  },
+  {
+    "name": "Da Nang",
+    "country": "Vietnam",
+    "activities": ["Beach lounging", "Sightseeing", "Culinary tours"],
+    "nationalDish": "Mi Quang",
+    "bestTimeToVisit": "February to May",
+    "description": "A coastal city known for its sandy beaches, vibrant food scene, and gateway to historic sites like Hoi An and Hue.",
+    "tags": ["Beach", "Urban", "Cultural"]
+  },
+  {
+    "name": "Ha Long",
+    "country": "Vietnam",
+    "activities": ["Cruises", "Kayaking", "Cave exploration"],
+    "nationalDish": "Seafood Hotpot",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Famous for its emerald waters and limestone karsts, offering scenic boat tours and island-hopping adventures.",
+    "tags": ["Scenic", "Nature", "Adventure"]
+  },
+  {
+    "name": "Busan",
+    "country": "South Korea",
+    "activities": ["Beach lounging", "Seafood markets", "Temple visits"],
+    "nationalDish": "Milmyeon",
+    "bestTimeToVisit": "May to September",
+    "description": "A bustling port city known for its beaches, hot springs, and the country’s largest seafood market at Jagalchi.",
+    "tags": ["Coastal", "Cultural", "Urban"]
+  },
+  {
+    "name": "Jeju",
+    "country": "South Korea",
+    "activities": ["Sightseeing", "Hiking", "Beach lounging"],
+    "nationalDish": "Black Pork BBQ",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "A volcanic island offering natural wonders such as Hallasan Mountain, lava tubes, and pristine coastlines.",
+    "tags": ["Nature", "Scenic", "Adventure"]
+  },
+  {
+    "name": "Fukuoka",
+    "country": "Japan",
+    "activities": ["Sightseeing", "Street food", "Historic tours"],
+    "nationalDish": "Hakata Ramen",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A lively city on Japan’s Kyushu island, known for its yatai (street food stalls), ancient temples, and modern shopping.",
+    "tags": ["Urban", "Culinary", "Cultural"]
+  },
+  {
+    "name": "Nagoya",
+    "country": "Japan",
+    "activities": ["Historic tours", "Automotive museum visits", "Culinary experiences"],
+    "nationalDish": "Miso Katsu",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "An industrial powerhouse boasting Nagoya Castle, distinctive local cuisine, and a modern cityscape.",
+    "tags": ["Urban", "Historic", "Culinary"]
+  },
+  {
+    "name": "Nara",
+    "country": "Japan",
+    "activities": ["Historic tours", "Temple visits", "Nature walks"],
+    "nationalDish": "Kakinoha-zushi",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "Japan’s first permanent capital, famous for its friendly deer, UNESCO-listed temples, and serene atmosphere.",
+    "tags": ["Historic", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Yokohama",
+    "country": "Japan",
+    "activities": ["Sightseeing", "Harbor cruises", "Chinatown visits"],
+    "nationalDish": "Sanma-Men (Yokohama Ramen)",
+    "bestTimeToVisit": "March to May, October to November",
+    "description": "A major port city south of Tokyo, known for its modern Minato Mirai district, cosmopolitan dining, and waterfront views.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "Taipei",
+    "country": "Taiwan",
+    "activities": ["Night market tours", "Sightseeing", "Cultural visits"],
+    "nationalDish": "Beef Noodle Soup",
+    "bestTimeToVisit": "October to April",
+    "description": "Taiwan’s capital, famed for its towering Taipei 101 skyscraper, vibrant night markets, and rich cultural heritage.",
+    "tags": ["Urban", "Cultural", "Modern"]
+  },
+  {
+    "name": "Kaohsiung",
+    "country": "Taiwan",
+    "activities": ["Sightseeing", "Harbor tours", "Culinary tours"],
+    "nationalDish": "Seafood Congee",
+    "bestTimeToVisit": "November to April",
+    "description": "A bustling port city in southern Taiwan, known for its artistic Pier-2 district, Lotus Pond temples, and harbor nightlife.",
+    "tags": ["Urban", "Cultural", "Coastal"]
+  },
+  {
+    "name": "Cebu City",
+    "country": "Philippines",
+    "activities": ["Historic tours", "Island hopping", "Culinary experiences"],
+    "nationalDish": "Lechon",
+    "bestTimeToVisit": "December to May",
+    "description": "A bustling gateway to the Visayas, offering colonial heritage sites, beautiful nearby islands, and renowned local roast pig.",
+    "tags": ["Historic", "Coastal", "Cultural"]
+  },
+  {
+    "name": "Davao",
+    "country": "Philippines",
+    "activities": ["Sightseeing", "Nature parks", "Cultural experiences"],
+    "nationalDish": "Durian Candy",
+    "bestTimeToVisit": "December to May",
+    "description": "A major city on Mindanao Island, noted for its clean streets, towering Mount Apo, and famous durian fruit.",
+    "tags": ["Urban", "Nature", "Cultural"]
+  },
+  {
+    "name": "Chicago",
+    "country": "USA",
+    "activities": ["Sightseeing", "Museum visits", "Culinary experiences"],
+    "nationalDish": "Deep-Dish Pizza",
+    "bestTimeToVisit": "April to May, September to October",
+    "description": "A Midwestern metropolis on Lake Michigan, celebrated for its iconic skyline, deep-dish pizza, and vibrant arts scene.",
+    "tags": ["Urban", "Cultural", "Modern"]
+  },
+  {
+    "name": "Philadelphia",
+    "country": "USA",
+    "activities": ["Sightseeing", "Historic tours", "Culinary tours"],
+    "nationalDish": "Philly Cheesesteak",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "One of America’s oldest cities, known for the Liberty Bell, Independence Hall, and a thriving foodie scene.",
+    "tags": ["Historic", "Urban", "Cultural"]
+  },
+  {
+    "name": "Orlando",
+    "country": "USA",
+    "activities": ["Theme parks", "Shopping", "Entertainment shows"],
+    "nationalDish": "Key Lime Pie (regional favorite)",
+    "bestTimeToVisit": "March to May",
+    "description": "The world’s theme park capital, home to Walt Disney World, Universal Studios, and a wide array of family attractions.",
+    "tags": ["Entertainment", "Family", "Urban"]
+  },
+  {
+    "name": "Seattle",
+    "country": "USA",
+    "activities": ["Sightseeing", "Coffee culture", "Ferry rides"],
+    "nationalDish": "Salmon Chowder",
+    "bestTimeToVisit": "June to September",
+    "description": "A Pacific Northwest gem, famous for the Space Needle, waterfront markets, and a thriving tech and coffee scene.",
+    "tags": ["Urban", "Scenic", "Cultural"]
+  },
+  {
+    "name": "Dallas",
+    "country": "USA",
+    "activities": ["Sightseeing", "Shopping", "Culinary experiences"],
+    "nationalDish": "Texas BBQ Brisket",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A modern metropolis in north Texas, known for its cultural museums, vibrant arts district, and sports franchises.",
+    "tags": ["Urban", "Modern", "Cultural"]
+  },
+  {
+    "name": "San Diego",
+    "country": "USA",
+    "activities": ["Beach lounging", "Sightseeing", "Theme park visits"],
+    "nationalDish": "California Burrito",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A coastal city near the Mexican border, acclaimed for its pleasant climate, Balboa Park, and laid-back beach culture.",
+    "tags": ["Coastal", "Urban", "Relaxation"]
+  },
+  {
+    "name": "Gold Coast",
+    "country": "Australia",
+    "activities": ["Beach lounging", "Surfing", "Theme parks"],
+    "nationalDish": "Barramundi Burger",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A famed holiday region along Australia’s east coast, known for its high-rise skyline, surf beaches, and entertainment venues.",
+    "tags": ["Beach", "Entertainment", "Relaxation"]
+  },
+  {
+    "name": "Adelaide",
+    "country": "Australia",
+    "activities": ["Wine tours", "Cultural festivals", "Beach lounging"],
+    "nationalDish": "Pie Floater",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "A laid-back city celebrated for its surrounding wine regions, lush parklands, and lively arts festivals.",
+    "tags": ["Urban", "Cultural", "Gastronomic"]
+  },
+  {
+    "name": "Canberra",
+    "country": "Australia",
+    "activities": ["Museum visits", "Sightseeing", "Lake activities"],
+    "nationalDish": "Australian Meat Pie",
+    "bestTimeToVisit": "September to November, March to May",
+    "description": "Australia’s capital, designed around Lake Burley Griffin, featuring national institutions and carefully planned gardens.",
+    "tags": ["Urban", "Cultural", "Historic"]
+  },
+  {
+    "name": "Rotorua",
+    "country": "New Zealand",
+    "activities": ["Geothermal tours", "Maori cultural shows", "Lake activities"],
+    "nationalDish": "Hāngī",
+    "bestTimeToVisit": "November to April",
+    "description": "Known for its geothermal hot springs, geysers, and strong Maori heritage, offering a unique cultural-natural blend.",
+    "tags": ["Nature", "Cultural", "Scenic"]
+  },
+  {
+    "name": "Nadi",
+    "country": "Fiji",
+    "activities": ["Beach lounging", "Island hopping", "Cultural experiences"],
+    "nationalDish": "Kokoda",
+    "bestTimeToVisit": "May to September",
+    "description": "A gateway city on Fiji’s main island, offering pristine beaches, coral reefs, and a relaxed Polynesian vibe.",
+    "tags": ["Tropical", "Beach", "Relaxation"]
+  },
+  {
+    "name": "Chengdu",
+    "country": "China",
+    "activities": ["Sightseeing", "Panda reserve visit", "Culinary tours"],
+    "nationalDish": "Mapo Tofu",
+    "bestTimeToVisit": "March to June, September to November",
+    "description": "The capital of Sichuan province, famous for its spicy cuisine, laid-back teahouses, and giant panda sanctuaries.",
+    "tags": ["Urban", "Culinary", "Cultural"]
+  },
+  {
+    "name": "Guilin",
+    "country": "China",
+    "activities": ["Sightseeing", "River cruises", "Karst mountain exploration"],
+    "nationalDish": "Guilin Rice Noodles",
+    "bestTimeToVisit": "April to June, September to November",
+    "description": "Known for its dramatic limestone landscapes and the meandering Li River, offering stunning natural scenery.",
+    "tags": ["Nature", "Scenic", "Relaxation"]
+  },
+  {
+    "name": "Hangzhou",
+    "country": "China",
+    "activities": ["Lake tours", "Temple visits", "Tea plantation visits"],
+    "nationalDish": "Dongpo Pork",
+    "bestTimeToVisit": "March to May, September to November",
+    "description": "Famed for the picturesque West Lake, classical gardens, and its rich silk-and-tea heritage.",
+    "tags": ["Scenic", "Cultural", "Historic"]
+  },
+  {
+    "name": "Oxford",
+    "country": "England",
+    "activities": ["Sightseeing", "University tours", "Historic walks"],
+    "nationalDish": "Sunday Roast (regional specialty)",
+    "bestTimeToVisit": "May to September",
+    "description": "A medieval university city along the River Thames, known for its historic colleges and literary heritage.",
+    "tags": ["Historic", "Academic", "Cultural"]
+  },
+  {
+    "name": "Cambridge",
+    "country": "England",
+    "activities": ["Sightseeing", "Punting on the river", "University visits"],
+    "nationalDish": "Sticky Toffee Pudding (regional favorite)",
+    "bestTimeToVisit": "May to September",
+    "description": "An iconic university town with centuries-old colleges, scenic river views, and a vibrant academic atmosphere.",
+    "tags": ["Historic", "Academic", "Scenic"]
+  },
+  {
+    "name": "Bath",
+    "country": "England",
+    "activities": ["Historic tours", "Thermal spa visits", "Cultural events"],
+    "nationalDish": "Bath Bun",
+    "bestTimeToVisit": "June to September",
+    "description": "A UNESCO World Heritage city known for its natural hot springs, Georgian architecture, and Roman-built baths.",
+    "tags": ["Historic", "Cultural", "Relaxation"]
+  },
+  {
+    "name": "Cardiff",
+    "country": "Wales",
+    "activities": ["Sightseeing", "Historic tours", "Cultural events"],
+    "nationalDish": "Welsh Rarebit",
+    "bestTimeToVisit": "May to September",
+    "description": "Wales’ capital, renowned for its medieval castle, waterfront development in Cardiff Bay, and rugby culture.",
+    "tags": ["Historic", "Urban", "Cultural"]
+  },
+  {
+    "name": "Inverness",
+    "country": "Scotland",
+    "activities": ["Sightseeing", "Highland tours", "Loch Ness cruises"],
+    "nationalDish": "Cullen Skink",
+    "bestTimeToVisit": "May to September",
+    "description": "The capital of the Scottish Highlands, providing access to picturesque lochs, castles, and outdoor adventures.",
+    "tags": ["Scenic", "Historic", "Nature"]
+  }
+]
+
